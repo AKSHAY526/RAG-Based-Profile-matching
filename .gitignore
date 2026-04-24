@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+chroma_db/
+.ipynb_checkpoints/
+logs/
+*.mp4
+*.avi
+*.mov
+test_chroma/
