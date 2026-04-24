@@ -1,0 +1,31 @@
+Job Title: Senior Machine Learning Engineer
+
+Company: InnovateTech Solutions
+Location: San Francisco, CA (Hybrid)
+Salary: $160,000 - $200,000
+
+About the Role:
+We are looking for a Senior Machine Learning Engineer to join our AI team and build production-grade ML systems. You will work on recommendation engines, NLP pipelines, and real-time prediction services that impact millions of users.
+
+Responsibilities:
+- Design, build, and deploy machine learning models for production use
+- Build and maintain ML pipelines for training, evaluation, and serving
+- Collaborate with product and engineering teams to identify ML opportunities
+- Optimize model performance for latency and throughput requirements
+- Mentor junior ML engineers and establish best practices
+- Conduct A/B tests to measure model impact on business metrics
+
+Requirements:
+- 5+ years of experience in machine learning engineering
+- Strong proficiency in Python, TensorFlow or PyTorch
+- Experience with NLP, recommendation systems, or computer vision
+- Hands-on experience with ML deployment (Docker, Kubernetes, AWS SageMaker)
+- Solid understanding of distributed computing (Spark, Dask)
+- Experience with experiment tracking tools (MLflow, Weights & Biases)
+- M.S. or Ph.D. in Computer Science, Statistics, or related field preferred
+
+Nice to Have:
+- Experience with large language models and transformer architectures
+- Published research in ML/AI conferences
+- Experience with feature stores and real-time feature engineering
+- Knowledge of A/B testing frameworks

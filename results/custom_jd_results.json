@@ -1,0 +1,82 @@
+{
+  "job_description": " DevOps Engineer",
+  "parsed_requirements": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_experience_years": 0
+  },
+  "top_matches": [
+    {
+      "candidate_name": "David Rodriguez",
+      "resume_path": "resumes/david_rodriguez.pdf",
+      "match_score": 44,
+      "matched_skills": [],
+      "missing_required_skills": [],
+      "experience_years": 8,
+      "relevant_excerpts": [
+        "Professional Summary\nDevOps Engineer with 8 years of experience in cloud infrastructure, automation, and site reliability. Proven track record\nof building resilient systems with 99.99% uptime across m",
+        "Work Experience\nLead DevOps Engineer\nFinServe Global | May 2020 - Present\n- Managed infrastructure for a financial platform serving 2M users with 99.99% uptime SLA\n- Implemented infrastructure as code",
+        "Skills\nAWS, Azure, Terraform, Ansible, Docker, Kubernetes, Jenkins, Python, Bash, Prometheus, Grafana, Linux"
+      ],
+      "reasoning": "Relevant resume sections: Experience, Skills, Summary. Partial match; some relevant experience but gaps in key areas."
+    },
+    {
+      "candidate_name": "Laura Bennett",
+      "resume_path": "resumes/laura_bennett.pdf",
+      "match_score": 38,
+      "matched_skills": [],
+      "missing_required_skills": [],
+      "experience_years": 4,
+      "relevant_excerpts": [
+        "Professional Summary\nMLOps Engineer with 4 years of experience building and maintaining ML infrastructure. Bridges the gap between data\nscience and production engineering to deliver reliable ML system",
+        "Work Experience\nSenior MLOps Engineer\nMLScale Inc. | Apr 2022 - Present\n- Built end-to-end ML platform using Kubeflow serving 30+ models in production\n- Implemented feature store using Feast reducing "
+      ],
+      "reasoning": "Relevant resume sections: Experience, Summary. Partial match; some relevant experience but gaps in key areas."
+    },
+    {
+      "candidate_name": "Alex Turner",
+      "resume_path": "resumes/alex_turner.pdf",
+      "match_score": 37,
+      "matched_skills": [],
+      "missing_required_skills": [],
+      "experience_years": 5,
+      "relevant_excerpts": [
+        "Work Experience\nSenior Platform Engineer\nDevPlatform Co. | Feb 2022 - Present\n- Built internal developer platform using Backstage serving 200+ engineers\n- Implemented GitOps workflows using ArgoCD man",
+        "Professional Summary\nPlatform Engineer with 5 years of experience building internal developer platforms and tooling. Focused on improving\ndeveloper experience through self-service infrastructure and a",
+        "Certifications\n- CKA (Certified Kubernetes Administrator)\n- AWS Certified DevOps Engineer"
+      ],
+      "reasoning": "Relevant resume sections: Certifications, Experience, Summary. Partial match; some relevant experience but gaps in key areas."
+    },
+    {
+      "candidate_name": "Tanya Nguyen",
+      "resume_path": "resumes/tanya_nguyen.pdf",
+      "match_score": 31,
+      "matched_skills": [],
+      "missing_required_skills": [],
+      "experience_years": 5,
+      "relevant_excerpts": [
+        "Certifications\n- Google Cloud Professional DevOps Engineer\n- CKA (Certified Kubernetes Administrator)",
+        "Professional Summary\nSite Reliability Engineer with 5 years of experience ensuring system reliability and performance at scale. Combines\nsoftware engineering and operations expertise to build self-hea"
+      ],
+      "reasoning": "Relevant resume sections: Certifications, Summary. Partial match; some relevant experience but gaps in key areas."
+    },
+    {
+      "candidate_name": "Marcus Johnson",
+      "resume_path": "resumes/marcus_johnson.pdf",
+      "match_score": 31,
+      "matched_skills": [],
+      "missing_required_skills": [],
+      "experience_years": 5,
+      "relevant_excerpts": [
+        "Professional Summary\nFull Stack Developer with 5 years of experience building web applications using React, Node.js, and cloud services.\nPassionate about clean code, test-driven development, and deliv",
+        "Work Experience\nSenior Full Stack Developer\nWebCraft Solutions | Apr 2022 - Present\n- Architected a microservices-based e-commerce platform handling 50K daily transactions\n- Migrated legacy jQuery fro"
+      ],
+      "reasoning": "Relevant resume sections: Experience, Summary. Partial match; some relevant experience but gaps in key areas."
+    }
+  ],
+  "search_metadata": {
+    "total_candidates_evaluated": 15,
+    "results_returned": 5,
+    "query_time_seconds": 0.055
+  }
+}

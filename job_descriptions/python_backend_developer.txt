@@ -1,0 +1,32 @@
+Job Title: Python Backend Developer
+
+Company: APIFirst Technologies
+Location: Remote (US)
+Salary: $110,000 - $145,000
+
+About the Role:
+We need a Python Backend Developer to build and scale our API platform. You will design high-performance REST APIs, implement data processing pipelines, and work with modern Python frameworks to deliver reliable backend services.
+
+Responsibilities:
+- Design and develop REST APIs using Django, Flask, or FastAPI
+- Build data processing and automation pipelines
+- Optimize database queries and application performance
+- Write comprehensive tests and maintain code quality
+- Design database schemas and manage migrations
+- Implement caching strategies and background task processing
+- Collaborate with frontend and mobile teams on API contracts
+
+Requirements:
+- 4+ years of Python development experience
+- Strong experience with Django or FastAPI
+- Proficiency in PostgreSQL and Redis
+- Experience with task queues (Celery, RQ)
+- Familiarity with Docker and cloud deployment (AWS)
+- Understanding of REST API design principles and best practices
+- Experience with version control (Git) and agile methodologies
+
+Nice to Have:
+- Experience with web scraping (Scrapy, BeautifulSoup)
+- Knowledge of message brokers (RabbitMQ, Kafka)
+- Experience with GraphQL
+- Familiarity with microservices patterns

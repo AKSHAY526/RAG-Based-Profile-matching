@@ -1,0 +1,32 @@
+Job Title: Senior Data Engineer
+
+Company: DataStream Analytics
+Location: Seattle, WA (Hybrid)
+Salary: $140,000 - $175,000
+
+About the Role:
+We are seeking a Senior Data Engineer to design and build our next-generation data platform. You will be responsible for creating scalable data pipelines, managing our data warehouse, and ensuring data quality across the organization.
+
+Responsibilities:
+- Design and implement scalable ETL/ELT data pipelines
+- Build and maintain data warehouse architecture on Snowflake or Redshift
+- Develop real-time data streaming solutions using Kafka or Kinesis
+- Implement data quality monitoring and alerting systems
+- Optimize query performance and data storage costs
+- Collaborate with data scientists and analysts on data modeling
+- Document data architecture and maintain data catalogs
+
+Requirements:
+- 5+ years of experience in data engineering
+- Expert-level SQL and Python skills
+- Experience with Apache Spark, Airflow, and Kafka
+- Hands-on experience with cloud data warehouses (Snowflake, Redshift, BigQuery)
+- Knowledge of data modeling techniques (star schema, data vault)
+- Experience with infrastructure as code (Terraform, CloudFormation)
+- Strong understanding of data governance and quality frameworks
+
+Nice to Have:
+- Experience with dbt for data transformation
+- Knowledge of streaming frameworks (Flink, Spark Streaming)
+- Experience with data catalog tools (DataHub, Amundsen)
+- Familiarity with machine learning pipelines

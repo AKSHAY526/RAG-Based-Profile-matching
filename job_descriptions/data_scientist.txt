@@ -1,0 +1,31 @@
+Job Title: Data Scientist
+
+Company: PredictiveEdge Analytics
+Location: Orlando, FL (Hybrid)
+Salary: $100,000 - $135,000
+
+About the Role:
+We are looking for a Data Scientist to apply statistical modeling and machine learning techniques to solve complex business problems. You will work with large datasets, build predictive models, and communicate insights to stakeholders across the organization.
+
+Responsibilities:
+- Develop predictive models for customer behavior and business forecasting
+- Perform exploratory data analysis on large and complex datasets
+- Design and analyze A/B tests for product experiments
+- Build and maintain automated reporting and dashboards
+- Communicate findings and recommendations to non-technical stakeholders
+- Collaborate with engineering teams to deploy models to production
+
+Requirements:
+- 3+ years of experience in data science or analytics
+- Strong proficiency in Python and SQL
+- Experience with machine learning libraries (Scikit-learn, XGBoost)
+- Solid foundation in statistics and probability
+- Experience with data visualization tools (Tableau, Matplotlib, Seaborn)
+- Ability to work with Jupyter notebooks for analysis and documentation
+- M.S. in Data Science, Statistics, Computer Science, or related field
+
+Nice to Have:
+- Experience with deep learning frameworks (TensorFlow, PyTorch)
+- Knowledge of time series forecasting methods
+- Experience with cloud ML platforms (AWS SageMaker, GCP Vertex AI)
+- Background in a specific domain (finance, healthcare, retail)

@@ -1,0 +1,32 @@
+Job Title: DevOps Engineer
+
+Company: CloudNative Systems
+Location: New York, NY (On-site)
+Salary: $130,000 - $165,000
+
+About the Role:
+We are looking for a DevOps Engineer to build and maintain our cloud infrastructure and deployment pipelines. You will work closely with development teams to improve reliability, scalability, and deployment velocity.
+
+Responsibilities:
+- Design and manage cloud infrastructure on AWS using infrastructure as code
+- Build and maintain CI/CD pipelines for automated testing and deployment
+- Manage Kubernetes clusters and containerized workloads
+- Implement monitoring, logging, and alerting solutions
+- Automate operational tasks and incident response procedures
+- Ensure system security and compliance with industry standards
+- Participate in on-call rotation and incident management
+
+Requirements:
+- 4+ years of experience in DevOps or SRE roles
+- Strong experience with AWS services (EC2, ECS, Lambda, RDS, S3)
+- Proficiency in Terraform or CloudFormation for infrastructure as code
+- Experience with Docker and Kubernetes in production environments
+- Strong scripting skills in Python or Bash
+- Experience with CI/CD tools (Jenkins, GitHub Actions, GitLab CI)
+- Knowledge of monitoring tools (Prometheus, Grafana, Datadog)
+
+Nice to Have:
+- Experience with multi-cloud environments (Azure, GCP)
+- Knowledge of service mesh (Istio, Linkerd)
+- Experience with GitOps workflows (ArgoCD, Flux)
+- Certifications in AWS or Kubernetes

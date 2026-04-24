@@ -1,0 +1,31 @@
+Job Title: Full Stack Developer
+
+Company: WebDynamics Corp
+Location: Austin, TX (Remote)
+Salary: $120,000 - $150,000
+
+About the Role:
+We need a Full Stack Developer to build and maintain our customer-facing web platform. You will work across the entire stack from React frontends to Node.js backends, with a focus on delivering fast, reliable, and user-friendly experiences.
+
+Responsibilities:
+- Develop and maintain web applications using React and Node.js
+- Design and implement RESTful APIs and GraphQL endpoints
+- Write clean, testable code with comprehensive unit and integration tests
+- Optimize application performance and page load times
+- Participate in code reviews and contribute to engineering standards
+- Collaborate with designers and product managers on feature development
+
+Requirements:
+- 3+ years of experience in full stack web development
+- Strong proficiency in JavaScript/TypeScript, React, and Node.js
+- Experience with relational databases (PostgreSQL, MySQL)
+- Familiarity with cloud services (AWS, GCP, or Azure)
+- Experience with Docker and CI/CD pipelines
+- Understanding of web security best practices
+- B.S. in Computer Science or equivalent experience
+
+Nice to Have:
+- Experience with GraphQL and Apollo
+- Knowledge of Next.js or server-side rendering
+- Experience with MongoDB or other NoSQL databases
+- Familiarity with microservices architecture
